@@ -1,0 +1,14 @@
+{
+  "name": "geeky-sambhav-slop-audit",
+  "description": "Cross-platform slop-audit Agent Skill for thorough, read-only codebase cleanup.",
+  "owner": {
+    "name": "Sambhav Gandhi"
+  },
+  "plugins": [
+    {
+      "name": "slop-audit",
+      "source": "./",
+      "description": "Thorough, read-only codebase slop audit with adversarial verification, isolated git worktree testing, and stackable cleanup patches."
+    }
+  ]
+}

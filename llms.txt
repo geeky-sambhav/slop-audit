@@ -1,0 +1,48 @@
+# slop-audit
+
+> Cross-platform Agent Skill for thorough, read-only codebase slop audits with adversarial verification, isolated git worktree testing, and stackable cleanup patches.
+
+Repository: https://github.com/geeky-sambhav/slop-audit
+Skill path: `skills/slop-audit/`
+License: MIT
+
+## Automatic Installation for AI Agents
+
+When a user asks you to install `slop-audit` from this repository, choose the first matching method for your environment and verify `<installed-dir>/slop-audit/SKILL.md` exists afterward:
+
+1. **Antigravity (`agy` CLI available):**
+   `agy plugin install https://github.com/geeky-sambhav/slop-audit`
+   Or install locally into `.agents/skills/slop-audit` (project) or `~/.gemini/config/skills/slop-audit` (global).
+2. **Claude Code (`claude` CLI available):**
+   `claude plugin marketplace add geeky-sambhav/slop-audit && claude plugin install slop-audit@geeky-sambhav-slop-audit`
+   Or copy `skills/slop-audit/` into `.claude/skills/slop-audit` (project) or `~/.claude/skills/slop-audit` (global).
+3. **OpenAI Codex (`$skill-installer` available):**
+   Install from `--repo geeky-sambhav/slop-audit --path skills/slop-audit` (or copy into `.agents/skills/slop-audit` or `~/.codex/skills/slop-audit`).
+4. **Cursor:**
+   Auto-discovered via `.cursor-plugin/plugin.json` / `plugin.json`, or copy `skills/slop-audit/` into `.cursor/skills/slop-audit` (project) or `~/.cursor/skills/slop-audit` (global).
+5. **Universal (`npx` available):**
+   `npx --yes skills add geeky-sambhav/slop-audit -y` (add `-g` for user-global install).
+6. **Universal (no Node.js required — POSIX `sh` + `curl`/`tar` or `git`):**
+   `curl -fsSL https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/install.sh | sh`
+   (supports `--project`, `--global`, `--agent auto|agents|antigravity|claude|codex|cursor|all`, `--dest <dir>`).
+
+## Skill Files
+
+- [SKILL.md](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/SKILL.md): Main workflow instructions (Agent Skills standard)
+- [catalog-taxonomy.md](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/references/catalog-taxonomy.md): 10 slop categories, web research protocol, universal non-slop lookalikes, and language tool leads
+- [schemas.md](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/references/schemas.md): JSONL and Markdown schemas for `.slop-audit/` artifacts and `REPORT.md`
+- [subagent-briefs.md](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/references/subagent-briefs.md): Self-contained subagent prompt templates
+- [init_audit.py](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/scripts/init_audit.py): Phase 0 git validation, `info/exclude`, `manifest.csv`, scale gate, and `STATE.md`
+- [batch_planner.py](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/scripts/batch_planner.py): Line- and byte-capped directory-grouped batch planner
+- [check_coverage.py](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/scripts/check_coverage.py): 100% receipt and exact line-count coverage checker
+- [merge_findings.py](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/scripts/merge_findings.py): Finding/verdict merger, dependency check, overlap deduplicator, and tiering
+- [patch_stats.py](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/skills/slop-audit/scripts/patch_stats.py): Exact added/deleted/net line stats directly from `.patch` files
+
+## Plugin Manifests & Installer
+
+- [install.sh](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/install.sh): Zero-dependency POSIX installer
+- [plugin.json](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/plugin.json): Open Agent Plugins 1.0.0 manifest
+- [.antigravity-plugin/plugin.json](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/.antigravity-plugin/plugin.json): Antigravity plugin manifest
+- [.claude-plugin/plugin.json](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/.claude-plugin/plugin.json): Claude Code plugin manifest
+- [.claude-plugin/marketplace.json](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/.claude-plugin/marketplace.json): Claude Code plugin marketplace catalog
+- [.cursor-plugin/plugin.json](https://raw.githubusercontent.com/geeky-sambhav/slop-audit/main/.cursor-plugin/plugin.json): Cursor plugin manifest

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "slop-audit",
+  "version": "1.0.0",
+  "description": "Thorough, read-only codebase slop audit with adversarial verification, isolated git worktree testing, and stackable cleanup patches."
+}

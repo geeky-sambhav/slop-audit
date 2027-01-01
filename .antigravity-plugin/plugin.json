@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "slop-audit",
+  "displayName": "Slop Audit",
+  "version": "1.0.0",
+  "description": "Thorough, read-only codebase slop audit with adversarial verification, isolated git worktree testing, and stackable cleanup patches.",
+  "suggestedPrompts": [
+    "Run a read-only slop audit on this repository",
+    "Audit this codebase for dead code, tautological tests, and stray files",
+    "Run slop-audit scoped to the src/ directory"
+  ],
+  "author": {
+    "name": "Sambhav Gandhi",
+    "url": "https://github.com/geeky-sambhav"
+  },
+  "homepage": "https://github.com/geeky-sambhav/slop-audit",
+  "repository": "https://github.com/geeky-sambhav/slop-audit",
+  "license": "MIT",
+  "keywords": [
+    "slop-audit",
+    "code-cleanup",
+    "dead-code",
+    "refactoring",
+    "code-quality",
+    "audit"
+  ]
+}
